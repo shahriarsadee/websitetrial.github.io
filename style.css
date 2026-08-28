@@ -1,0 +1,40 @@
+/* ==================== BLOCK 01: DESIGN TOKENS ==================== */
+:root{--bg:#f5f4ef;--surface:#fff;--text:#111;--muted:#686860;--line:#deddd6;--green:#087b55;--green-dark:#143c30;--green-soft:#dbeee5;--dark:#111;--max:1180px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}.container{width:min(var(--max),90%);margin:auto}
+
+/* ==================== BLOCK 02: NAVIGATION ==================== */
+.site-header{position:sticky;top:0;z-index:100;background:#f5f4efe8;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:74px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 1.35rem "Space Grotesk";letter-spacing:.08em}.brand span{color:var(--green)}.nav-links{display:flex;gap:28px;font-size:.88rem}.nav-links a:hover{color:var(--green)}.menu-toggle{display:none;border:0;background:transparent;font-size:1.4rem}
+
+/* ==================== BLOCK 03: HERO ==================== */
+.hero{min-height:calc(100vh - 74px);display:grid;grid-template-columns:1.25fr .75fr;gap:80px;align-items:center;padding:85px 0}.eyebrow,.section-label,.project-number,.note-card span,.certificate-card span{font-size:.7rem;letter-spacing:.17em;font-weight:700;color:var(--green)}.hero h1{font:700 clamp(4rem,8vw,7.5rem)/.88 "Space Grotesk";letter-spacing:-.075em;margin:20px 0}.hero h1 span{color:var(--green)}.hero-role{font-size:1.18rem;max-width:680px}.hero-description{color:var(--muted);max-width:600px;margin:18px 0 30px}.hero-buttons{display:flex;gap:10px;flex-wrap:wrap}.btn{padding:12px 19px;border-radius:999px;font-weight:700;font-size:.88rem}.btn-primary{background:#111;color:#fff}.btn-secondary{border:1px solid #bbb9b0}
+
+/* ==================== BLOCK 04: PROFILE CARD ==================== */
+.profile-card{background:var(--green-dark);color:#fff;border-radius:24px;padding:28px;box-shadow:0 25px 70px #143c3026}.profile-image{height:250px;border-radius:16px;background:#b8d3c7;overflow:hidden;position:relative}.profile-image img{width:100%;height:100%;object-fit:cover}.photo-placeholder{width:100%;height:100%;display:none;align-items:center;justify-content:center;font:700 5rem "Space Grotesk";color:var(--green-dark)}.profile-info>div{border-top:1px solid #ffffff33;padding:17px 0}.profile-info small{display:block;color:#9fc9b9;font-size:.65rem;letter-spacing:.14em;margin-bottom:4px}
+
+/* ==================== BLOCK 05: GENERAL SECTIONS ==================== */
+.section{padding:125px 0}.two-column{display:grid;grid-template-columns:1fr 1fr;gap:100px;margin-top:50px}.two-column h2,.section-heading h2,.notes-section h2,.contact-section h2{font:600 clamp(2.5rem,5vw,4.8rem)/.98 "Space Grotesk";letter-spacing:-.065em}.two-column h2 span,.notes-section h2 span{color:var(--green)}.text-content .large-text{font-size:1.55rem;line-height:1.35;margin-bottom:25px}.text-content p:not(.large-text){color:var(--muted);margin-bottom:18px}
+
+/* ==================== BLOCK 06: EXPERIENCE ==================== */
+.dark-section{background:var(--dark);color:#f4f3ed}.dark-section .section-label{color:#76c7a8}.timeline{margin-top:55px;border-top:1px solid #ffffff22}.timeline-item{display:grid;grid-template-columns:190px 1fr;gap:30px;padding:28px 0;border-bottom:1px solid #ffffff22}.timeline-date{color:#76c7a8;font-size:.82rem;font-weight:700}.timeline-item h3{font:600 1.45rem "Space Grotesk";margin-bottom:6px}.timeline-item p{color:#aaa9a1;max-width:700px}
+
+/* ==================== BLOCK 07: PROJECTS ==================== */
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin:25px 0 50px}.section-heading p{color:var(--muted);max-width:330px}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project-card{min-height:390px;border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;background:#fff}.project-card.featured{background:var(--green-soft);border-color:#c8e3d6}.project-card h3{font:600 1.75rem/1.05 "Space Grotesk";margin:55px 0 14px;letter-spacing:-.04em}.project-card p{color:var(--muted)}.project-tags{margin-top:auto;padding-top:25px;font-size:.76rem;color:var(--green)}.project-link{margin-top:18px;font-weight:700;color:var(--green)}
+
+/* ==================== BLOCK 08: ACHIEVEMENTS ==================== */
+.light-section{background:#e8e7e0}.achievement-list{border-top:1px solid #c9c8c0}.achievement-row{display:grid;grid-template-columns:55px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid #c9c8c0}.achievement-row b{color:var(--green)}
+
+/* ==================== BLOCK 09: CERTIFICATES ==================== */
+.certificate-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:45px}.certificate-card{padding:28px;border:1px solid var(--line);background:#fff;border-radius:18px}.certificate-card h3{font:600 1.55rem "Space Grotesk";margin:20px 0 5px}.certificate-card p{color:var(--muted)}
+
+/* ==================== BLOCK 10: NOTES ==================== */
+.notes-section{background:var(--green-dark);color:#fff;padding:125px 0}.notes-section .section-label{color:#76c7a8}.notes-section h2{margin:25px 0 55px}.notes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.note-card{padding:25px;border-top:1px solid #ffffff55;transition:.2s}.note-card:hover{background:#1b4a3c}.note-card h3{font:600 1.4rem/1.15 "Space Grotesk";margin:20px 0 12px}.note-card p{color:#b8c9c2;font-size:.9rem;margin-bottom:20px}
+
+/* ==================== BLOCK 11: CONTACT ==================== */
+.contact-section{padding:145px 0}.contact-section h2{font-size:clamp(4rem,9vw,8rem);margin:25px 0}.contact-section>p{color:var(--muted)}.contact-links{display:flex;gap:25px;flex-wrap:wrap;margin-top:35px}.contact-links a{border-bottom:1px solid var(--green);padding-bottom:3px;font-weight:600}
+
+/* ==================== BLOCK 12: FOOTER ==================== */
+footer{border-top:1px solid var(--line);padding:25px 0;color:#777;font-size:.78rem}.footer-inner{display:flex;justify-content:space-between}
+
+/* ==================== BLOCK 13: MOBILE ==================== */
+@media(max-width:850px){.nav-links{display:none;position:absolute;top:74px;left:0;right:0;background:var(--bg);padding:25px 5%;flex-direction:column}.nav-links.open{display:flex}.menu-toggle{display:block}.hero,.two-column{grid-template-columns:1fr;gap:45px}.hero{padding:70px 0}.project-grid,.notes-grid{grid-template-columns:1fr}.section-heading{display:block}.section-heading p{margin-top:18px}.timeline-item{grid-template-columns:1fr;gap:7px}.certificate-grid{grid-template-columns:1fr}.section{padding:90px 0}}
+@media(max-width:520px){.hero h1{font-size:3.7rem}.profile-image{height:210px}.contact-section h2{font-size:4rem}.footer-inner{flex-direction:column;gap:7px}}
